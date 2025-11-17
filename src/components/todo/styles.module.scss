@@ -1,0 +1,113 @@
+.container{
+    width: 500px;
+    height: 90vh;
+    background-color: white;
+    border-radius: 5px;
+    box-shadow: rgb(191, 191, 191) 0px 0px 10px 4px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    font-family: sans-serif;
+    padding: 10px;
+    h1{
+            color: rgba(0, 0, 0, .85);
+    font-weight: 500;
+    font-size: 38px;
+    line-height: 1.23;
+        margin-bottom: 10px;
+        margin-top: 10px;
+    }
+    .line{
+        height: 1px;
+        width: 100%;
+        background-color: #d9d9d9;
+        margin: 20px 0 20px 0;
+    }
+    .listTodo::-webkit-scrollbar { display: none; }
+    .listTodo{
+        width: 100%;
+        height: 230px;
+        overflow-y: scroll;
+        padding: 2px;
+
+        .itemTodo{
+            display: flex;
+            justify-content: space-between;
+            width: 100%;
+            padding: 5px 0 5px 0;
+            .checkedTodo{
+                text-decoration: line-through;
+            }
+            label{
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                gap: 6px;
+                input{
+                    height: 18px;
+                    width: 18px;
+                }
+            }
+            .stateLow{
+                background-color: rgb(207, 207, 207);
+                color: rgb(63, 63, 63);
+                outline: 1px solid rgb(63, 63, 63);
+                padding: 4px;
+                border-radius: 2px;
+            }
+            .stateHight{
+                background-color: rgb(255, 217, 217);
+                color: rgb(199, 10, 10);
+                outline: 1px solid rgb(199, 10, 10);
+                padding: 4px;
+                border-radius: 2px;
+            }
+            .stateMedium{
+                background-color: rgb(213, 209, 255);
+                color: rgb(1, 21, 175);
+                outline: 1px solid rgb(1, 21, 175);
+                padding: 4px;
+                border-radius: 2px;
+            }
+        }
+        
+    }
+    .inTodo{
+        width: 100%;
+        padding-top: 20px;
+        display: flex;
+        .inAdd{
+            width: 70%;
+            height: 35px;
+            border: 1px solid #d9d9d9;
+            input{
+                border: none;
+                outline: none;
+                width: 100%;
+                padding-left: 15px;
+                height: 100%;
+                font-size: 16px;
+            }
+        }
+        select{
+            height: 35px;
+            width: 18%;
+            border: 1px solid #d9d9d9;
+        }
+        .btnAdd{
+            height: 35px;
+            width: 12%;
+            border: 1px solid #d9d9d9;
+            button{
+                height: 100%;
+                width: 100%;
+                background-color: rgb(58, 134, 255);
+                border: none;
+                outline: none;
+                color: white;
+                cursor: pointer;
+            }
+        }
+    }
+}

@@ -1,0 +1,77 @@
+.container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-top: 30px;
+    .search{
+        width: 100%;
+        h3{
+            font-weight: 600;
+            font-size: 15px;
+            padding-bottom: 5px;
+        }
+        .conInput{
+            display: flex;       
+            .divIn{
+            height: 35px;
+            border: 1px solid #d9d9d9;
+             width: 92%;
+              input{
+                border: none;
+                outline: none;
+                padding-left: 10px;
+                height: 100%;
+                font-size: 16px;
+                width: 100%;
+            }
+             input::placeholder{
+                    opacity: 0.5;
+                }
+            }
+            .divIn:hover{
+                border: 1px solid #40a1f1;
+            }
+            .divIn:focus-within{
+                border: 1px solid #40a1f1;
+            }
+            
+            button{
+                flex-shrink: 1;
+                height: 35px;
+                width: 8%;
+                border: 1px solid #d9d9d9;
+                background-color: white;
+            }
+            button:hover{
+                border: 1px solid #40a1f1;
+            }
+        }
+    }
+    .selecte{
+        width: 100%;
+
+        h3{
+            font-weight: 600;
+            font-size: 15px;
+            padding-bottom: 5px;
+        }
+        .lblSe{
+            display: flex;
+            gap: 25px;
+            label{
+                font-size: 16px;
+                display: flex;
+                gap: 4px;
+            }
+        }
+    }
+   .filByPri{
+    width: 100%;
+    h3{
+            font-weight: 600;
+            font-size: 15px;
+            padding-bottom: 5px;
+        }
+   }
+}
